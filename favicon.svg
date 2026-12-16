@@ -1,23 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
-  <!-- Original drawing: a small pile of dull steel scrap pieces and nuggets. -->
+  <!-- Original drawing: a little heap of mixed metal junk: a coil spring tucked down against the pile, a bent strip, washers and a hex nut. -->
+  <g transform="translate(16 16) scale(1.03) translate(-16 -16.9)">
   <g stroke="#23272d" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round">
-    <!-- back-left shard -->
-    <path d="M3.2 19.4 6.1 12.6 11.4 10.9 13.6 15.3 11.9 20.6 6.4 22.3Z" fill="#7d858e"/>
-    <path d="M6.1 12.6 11.4 10.9 10.3 13.6 6.9 14.9Z" fill="#b9c1c9" stroke="none"/>
-    <!-- back-right nugget, slight bronze tint -->
-    <path d="M18.3 11.2 23.6 8.9 28.6 11.7 27.9 16.6 22.4 18.1 17.6 15.6Z" fill="#8a7a6a"/>
-    <path d="M18.3 11.2 23.6 8.9 28.6 11.7 25.2 12.4 21.3 12.1Z" fill="#c9b59c" stroke="none"/>
-    <!-- front-left chunk -->
-    <path d="M2.4 22.1 7.6 19.2 13.2 20.4 14.4 25.6 9.6 28.7 3.6 27.4Z" fill="#6d757e"/>
-    <path d="M2.4 22.1 7.6 19.2 13.2 20.4 10.4 21.9 6.1 22.3Z" fill="#aab2ba" stroke="none"/>
-    <!-- front-right chunk -->
-    <path d="M17.1 19.6 22.9 17.6 29.4 19.9 28.8 25.9 23.1 28.6 17.4 26.4Z" fill="#767e87"/>
-    <path d="M17.1 19.6 22.9 17.6 29.4 19.9 25.6 20.6 20.4 20.9Z" fill="#b3bbc3" stroke="none"/>
-    <!-- middle nugget on top -->
-    <path d="M10.6 17.1 14.9 13.9 19.8 15.4 20.6 19.6 16.4 22.4 11.4 21.1Z" fill="#8d959e"/>
-    <path d="M10.6 17.1 14.9 13.9 19.8 15.4 16.6 16.6 13.1 17.4Z" fill="#cdd4da" stroke="none"/>
+    <g transform="translate(0 3)">
+    <!-- small coil spring, standing at the back -->
+    <path d="M12.6 4.2c0-1.4 2-2.3 4.4-2.3s4.4.9 4.4 2.3v8.2c0 1.4-2 2.3-4.4 2.3s-4.4-.9-4.4-2.3Z" fill="#6d757e"/>
+    <ellipse cx="17" cy="4.2" rx="4.4" ry="2.3" fill="#9aa2aa"/>
+    <ellipse cx="17" cy="4.2" rx="1.9" ry="0.9" fill="#2b3037" stroke-width="0.7"/>
+    <path d="M12.6 6.2c1.2 1.2 2.7 1.8 4.4 1.8s3.2-.6 4.4-1.8M12.6 8.8c1.2 1.2 2.7 1.8 4.4 1.8s3.2-.6 4.4-1.8M12.6 11.4c1.2 1.2 2.7 1.8 4.4 1.8s3.2-.6 4.4-1.8" fill="none" stroke-width="0.9"/>
+    </g>
+    <!-- short bent strip on the right, lying over the spring -->
+    <path d="M19.4 14.0 27.2 10.4 30.4 13.1 28.6 15.4 26.6 13.8 23.9 15.3 29.3 19.2 27.3 22.1 21.2 17.6 18.7 15.9Z" fill="#8b939b"/>
+    <path d="M19.4 14.0 27.2 10.4 30.4 13.1 28.9 13.3 27 11.9 20.4 15.0Z" fill="#c2c9d0" stroke="none"/>
+    <!-- rusty washer, lying flat on the left -->
+    <path d="M1.6 18.3c0-2.5 2.9-4.4 6.6-4.4s6.6 1.9 6.6 4.4v1.8c0 2.5-2.9 4.4-6.6 4.4s-6.6-1.9-6.6-4.4Z" fill="#7a5440"/>
+    <ellipse cx="8.2" cy="18.3" rx="6.6" ry="4.4" fill="#9a6a4c"/>
+    <path d="M2.9 16.7c1.1-1.3 3-2.2 5.3-2.2 1.2 0 2.3.2 3.3.6-1.2-.1-2.5 0-3.7.3-2 .5-3.7 1-4.9 1.3Z" fill="#c6977a" stroke="none"/>
+    <ellipse cx="8.2" cy="18.3" rx="2.3" ry="1.5" fill="#2b3037" stroke-width="0.8"/>
+    <!-- steel washer, lying flat, front right -->
+    <path d="M15.4 22.4c0-2.6 3.1-4.6 7-4.6s7 2 7 4.6v1.9c0 2.6-3.1 4.6-7 4.6s-7-2-7-4.6Z" fill="#6f777f"/>
+    <ellipse cx="22.4" cy="22.4" rx="7" ry="4.6" fill="#8d959e"/>
+    <path d="M16.8 20.7c1.2-1.4 3.2-2.3 5.6-2.3 1.3 0 2.5.2 3.5.6-1.3-.1-2.6 0-3.9.3-2.1.5-3.9 1-5.2 1.4Z" fill="#c5ccd2" stroke="none"/>
+    <ellipse cx="22.4" cy="22.4" rx="2.5" ry="1.6" fill="#2b3037" stroke-width="0.8"/>
+    <!-- hex nut in front, biggest -->
+    <path d="M8.4 17.4 14.6 17.4 17.7 22.7 14.6 28 8.4 28 5.3 22.7Z" fill="#8d959e"/>
+    <path d="M8.4 17.4 14.6 17.4 15.8 19.5 7.2 19.5Z" fill="#c9d0d6" stroke="none"/>
+    <circle cx="11.5" cy="22.7" r="2.6" fill="#2b3037" stroke-width="0.9"/>
   </g>
-  <!-- small rust specks -->
-  <path d="M6.2 25.1 8.1 24.4 8.6 25.6 6.7 26.2Z" fill="#8f6447"/>
-  <path d="M23.9 23.6 25.9 23.1 26.2 24.4 24.3 24.9Z" fill="#8a6248"/>
+  </g>
 </svg>

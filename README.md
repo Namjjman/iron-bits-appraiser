@@ -34,7 +34,7 @@ Iron Bits Appraiser compares two items from Grim Dawn side by side. You tell it 
 
 ## Status
 
-Beta 0.9. Updates are added in batches, roughly once a week, as versions 0.9.1, 0.9.2 and so on. Version 1.0 will come after people outside have tested it.
+Beta 0.9.1. Updates are added in batches, roughly once a week, as versions 0.9.1, 0.9.2 and so on. Version 1.0 will come after people outside have tested it.
 
 ## Known issues
 
